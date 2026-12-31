@@ -6,7 +6,7 @@ Recovered from a 2021 experiment, rebuilt as a self-contained static page.
 
 ## quickstart
 
-Open it at [bobbymeyer.com/posts/albers-squares](https://bobbymeyer.com/posts/albers-squares).
+Open it at [bobbymeyer.github.io/albers-squares](https://bobbymeyer.github.io/albers-squares/).
 
 ## docs
 
